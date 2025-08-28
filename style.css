@@ -1,0 +1,394 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+/* body{
+  background: linear-gradient(45deg, #486c7d, #dafbff);
+} */
+
+@import url("https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Manrope:wght@200..800&family=Moo+Lah+Lah&family=Pacifico&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Lobster&family=Manrope:wght@200..800&family=Moo+Lah+Lah&family=Pacifico&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+.main-warrper {
+  text-align: center;
+}
+
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 58px;
+    align-items: center;
+}
+
+.main-header h2 {
+  font-family: "Lobster", serif;
+  font-weight: 700;
+  font-style: italic;
+  font-size: 24px;
+}
+
+.main-header ul li {
+  list-style: none;
+  padding-right: 58px;
+  font-family: "Lobster", serif;
+  font-weight: 700;
+  font-style: italic;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.main-header ul {
+  display: flex;
+}
+.dark-mode {
+    background-color: #121212;
+    color: #ffffff;
+}
+
+.banner-image img {
+  width: 100%;
+  height: 600px;
+}
+.main-warrper {
+  text-align: center;
+  margin-top: 70px;
+}
+.dark-mode .myname .rainbow-def{
+    color: #ffffff;
+}
+
+.myname .rainbow-def {
+    color: #000;
+    font-family: "Lobster", serif;
+    font-weight: 700;
+    font-style: italic;
+    font-size: 30px;
+}
+
+.dark-mode .myname .hey-def{
+    color: #ffffff;
+}
+
+.myname .hey-def {
+    color: blue;
+    font-family: "Lobster", serif;
+    font-weight: 700;
+    font-style: italic;
+    font-size: 60px;
+}
+
+.main-warrper .decp {
+    padding: 20px 58px;
+    line-height: 1.5;
+    text-align: justify;
+}
+
+.main-warrper #btn {
+    background-color: blue; /* Green */
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.main-warrper #btn:hover {
+    background-color: #45a049;
+    transform: translateY(-2px);
+}
+
+.main-warrper #btn:active {
+    background-color: #3e8e41;
+    transform: translateY(0);
+}
+
+.main-warrper #btn:focus {
+    outline: none;
+    box-shadow: 0 0 0 4px rgba(72, 239, 128, 0.3);
+}
+
+
+footer {
+    background-color: #333; 
+    color: white; 
+    padding: 20px 0; 
+    text-align: center; 
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    margin-top: 70px;
+}
+
+.whole-footer {
+    max-width: 1200px; 
+    margin: 0 auto; 
+    padding: 0 20px; 
+}
+
+
+.whole-footer p {
+    margin: 0; 
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/**** Drak mode  *****/
+
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 60px;
+    height: 34px;
+  }
+  
+  .switch input { 
+    opacity: 0;
+    width: 0;
+    height: 0;
+  }
+  
+  .slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #ccc;
+    -webkit-transition: .4s;
+    transition: .4s;
+  }
+  
+  .slider:before {
+    position: absolute;
+    content: "";
+    height: 26px;
+    width: 26px;
+    left: 4px;
+    bottom: 4px;
+    background-color: white;
+    -webkit-transition: .4s;
+    transition: .4s;
+  }
+  
+  input:checked + .slider {
+    background-color: #2196F3;
+  }
+  
+  input:focus + .slider {
+    box-shadow: 0 0 1px #2196F3;
+  }
+  
+  input:checked + .slider:before {
+    -webkit-transform: translateX(26px);
+    -ms-transform: translateX(26px);
+    transform: translateX(26px);
+  }
+  
+  /* Rounded sliders */
+  .slider.round {
+    border-radius: 34px;
+  }
+  
+  .slider.round:before {
+    border-radius: 50%;
+  }
+
+  /**** Scroll top ******/
+
+  #scrollToTopBtn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 0;
+    z-index: 1;
+    background: unset !important;
+    transition: 0.2s ease-in-out;
+    border: none;
+}
+#scrollToTopBtn:focus{
+  border: none !important;
+  box-shadow: none !important;
+  outline: none !important;
+}
+
+#scrollToTopBtn:hover{
+  transform: translateY(-10px);
+}
+
+#scrollToTopBtn::before{
+  content: "";
+  background: url(./images/scroll_up.png) no-repeat;
+  width: 64px;
+  height: 64px;
+  display: block;
+
+}
+
+/* Preloader container */
+
+/* #preloader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999; 
+} */
+
+/* Counter style */
+
+/* .counter {
+  font-size: 3rem;
+  color: deeppink;
+  font-weight: 700;
+} */
+
+
+#preloader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+.counter {
+  font-size: 3rem;
+  color: deeppink;
+  font-weight: 700;
+  margin-top: 20px;
+}
+
+.progress-container {
+  width: 80%;
+  height: 10px;
+  background-color: #333;
+  border-radius: 5px;
+  overflow: hidden;
+  margin-top: 10px;
+}
+
+.progress-bar {
+  height: 100%;
+  background-color: deeppink;
+  width: 0%;
+  transition: width 0.4s ease;
+}
+
+
+
+/* #scroll-indicator {
+  position: fixed;
+  width: 20px;
+  height: 20px;
+  background-color: rgba(0, 0, 0, 0.5);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9999;
+  transform: translate(-102%, 69%);
+} */
+
+/* #scroll-indicator {
+  position: fixed;
+  width: 40px;
+  height: 40px;
+  background-color: rgba(0, 0, 0, 0.5);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9999;
+  transform: translate(-50%, -50%);
+  transition: transform 0.1s ease-out, background-color 0.3s ease;
+  will-change: transform;
+}
+
+
+#scroll-indicator:hover {
+  background-color: rgba(255, 0, 0, 0.5);
+} */
+
+#scroll-indicator {
+  position: fixed;
+  width: 40px;
+  height: 40px;
+  background-color: rgba(0, 0, 0, 0.5);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9999;
+  will-change: transform;
+  /* Removed transition to allow JavaScript-driven smoothness */
+}
+
+
+/* Style for the custom alert box */
+.custom-alert {
+  position: fixed;
+  top: 20%;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: rgba(0, 0, 0, 0.8);
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+  display: none; /* Hidden by default */
+  z-index: 9999;
+  width: 300px;
+  text-align: center;
+}
+
+.custom-alert .alert-message {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.custom-alert button {
+  background-color: deeppink;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin-top: 15px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+}
+
+.custom-alert button:hover {
+  background-color: #ff0077;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
